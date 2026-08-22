@@ -25,7 +25,7 @@ const RouteList: React.FC<RouteListProps> = ({ selectedWall }) => {
     w90: {
       g5: '1234ABC'.split(''),
       g4: '123ABC'.split(''),
-      g3: '123ABC'.split(''),
+      g3: '123ABCD'.split(''),
       g2: '123ABC'.split(''),
       g1: '1ABC'.split(''),
       g0: '1AB'.split(''),
